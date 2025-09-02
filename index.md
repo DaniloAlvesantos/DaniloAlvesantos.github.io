@@ -1,11 +1,13 @@
 ---
 layout: page
-title: DaniloAlvesantos's Page
+title: Home
 permalink: /
 ---
 
+# Home Page
+
 ## Repositories
-[Repositories](https://github.com/DaniloAlvesantos?tab=repositories)
+[All repositories](https://github.com/DaniloAlvesantos?tab=repositories)
 
 ---
 
