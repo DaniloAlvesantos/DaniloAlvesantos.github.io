@@ -1,4 +1,12 @@
-![Hero](https://images.unsplash.com/photo-1499750310107-5fef28a66643?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D)
-# Danilo Alves dos Santos's Blog
+---
+layout: page
+title: DaniloAlvesantos's Page
+permalink: /
+---
+
+## Repositories
+[Repositories](https://github.com/DaniloAlvesantos?tab=repositories)
+
+---
 
 ## Posts

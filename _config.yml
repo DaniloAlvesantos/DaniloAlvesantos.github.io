@@ -1,0 +1,8 @@
+---
+title: DaniloAlvesantos's Page
+description: A simple personal webpage for showcasing projects and blogs.
+baseurl: "" # leave empty if deploying to username.github.io
+layout: page
+permalink: /
+theme: minima
+---
